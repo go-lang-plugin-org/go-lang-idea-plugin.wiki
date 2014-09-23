@@ -4,7 +4,7 @@
 * Open the Plugins installation page: File -> Settings -> Plugins -> Browse Repositories...
 * Search for "golang"
 * Right click on the proper plugin and install
-* Download latest release of the Google Go language.
+* Download [latest release of the Google Go language](http://golang.org/dl/).
 * Build and install it.
 * Open IDEA and create an empty Go project.
 * Go to File -> Project Structure and select SDKs entry in the left column of the new window
@@ -31,4 +31,4 @@ In MacOS you may need to press ⌘+⇧+G in Finder dialog and enter /usr/local/g
 
 # Tutorials
 
-Philip Andrew's Intellij Go Plugin tutorial
+[Philip Andrew's Intellij Go Plugin tutorial](http://webapp.org.ua/dev/intellij-idea-and-go-plugin/)

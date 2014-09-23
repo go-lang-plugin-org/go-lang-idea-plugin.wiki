@@ -1,4 +1,4 @@
-# How to use it
+## How to use it
 
 * Download and install Intellij IDEA (Ultimate or Community edition) or any other IntelliJ IDE that is build on the IDEA 133.326+ platform
 * Open the Plugins installation page: File -> Settings -> Plugins -> Browse Repositories...

@@ -8,7 +8,7 @@
 * Build and install it.
 * Open IDEA and create an empty Go project.
 * Go to File -> Project Structure and select SDKs entry in the left column of the new window
-* Add a new Google Go SDK by clicking the plus sign an choosing the appropriate SDK type. Select the GOROOT as the SDK folder. (See NOTE2 below about "The selected directory is not a valid home") 
+* Add a new Google Go SDK by clicking the plus sign an choosing the appropriate SDK type. Select the GOROOT as the SDK folder. (See NOTE2 below about "[The selected directory is not a valid home](http://stackoverflow.com/questions/19108421/the-selected-directory-is-not-a-valid-home-for-go-sdk)") 
 * After the SDK is defined, select "SDKs" under "Platform Settings", select the Go SDK, then adjust Classpath and Sourcepath entries. There should be a source path to each of GOROOT and GOPATH "src" directories (such as /usr/lib/go/src and /home/user/gocode/src). There should be a Classpath entry to each pkg directory (such as /usr/lib/go/pkg/linux_amd64 and /home/user/gocode/pkg)
 
 ### NOTE1
@@ -22,6 +22,8 @@ the correct import statement is: github.com/dlsniper/demogo/newpack not newpack
 Now you are ready to play with golang.
 
 ### NOTE2 
+
+Some common reasons for the error "[The selected directory is not a valid home for Go SDK](http://stackoverflow.com/questions/19108421/the-selected-directory-is-not-a-valid-home-for-go-sdk)"...
 
 Your installed Go SDK must be new enough to support the "go env" command. If you see an error about this in IntelliJ, upgrade to a newer version of Go.
 

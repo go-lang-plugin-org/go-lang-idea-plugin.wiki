@@ -4,9 +4,9 @@
 
 There are currently three major cases which could reflect in it's configuration:
 
-a. global single path
-b. global multiple paths
-c. individual setting per project.
+- a. global single path
+- b. global multiple paths
+- c. individual setting per project.
 
 Below is a description 
 

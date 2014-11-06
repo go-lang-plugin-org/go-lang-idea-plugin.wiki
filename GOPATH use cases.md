@@ -95,6 +95,12 @@ go get code.google.com/p/go.tools/cmd/goimports
 /home/florin/go/bin/goimports # the directory and executable are created
 ```
 
+Now, if one would want to create a project and start working on ```goimports```, the root directory for the project would be ```/home/florin/go/src/code.google.com/p/go.tools/imports```
+
+In file ```imports.go``` there's a dependency on another package, ```code.google.com/p/go.tools/astutil```. This package can be found under ```/home/florin/go/src/code.google.com/p/go.tools/astutil```.
+
+If ```code.google.com/p/go.tools/imports``` package would be dependent on another package, then that package would be automatically retrieved by the ```go tool``` during the get operation and the sources would be under ```$GOPATH/src```.
+
 NOTE: This _seems_ to be the most frequent setting encountered by the Go users as well as the one that seems to be preferred by the Go team. (assumption is made based on observation on previous tickets as well as studying the community)
 
 ### b. Global multiple paths

@@ -1,1 +1,20 @@
-This document is an attempt to reflect the GOPATH usecases.
+# This document is an attempt to reflect the GOPATH use cases.
+
+```GOPATH``` is an environment variable used by Go in order to store 3rd party packages as well as user projects.
+
+There are currently three major cases which could reflect in it's configuration:
+
+a. global single path
+b. global multiple paths
+c. individual setting per project.
+
+Below is a description 
+
+## a. Global single path
+
+## b. Global multiple paths
+
+## c. Individual setting per project
+
+This setting can be chosen by users who want an even more fine grained separation for their projects.
+It basically consists in either a. or b. but set for each individual project the user is working on.

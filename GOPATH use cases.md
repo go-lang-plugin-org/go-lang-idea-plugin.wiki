@@ -63,7 +63,7 @@ There are currently three major cases which could reflect in it's configuration:
 - [b. global multiple paths](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#b-global-multiple-paths)
 - [c. individual setting per project](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#c-individual-setting-per-project)
 
-Regardless of the way ```GOPATH``` is configured, a package found in ```GOROOT``` will always take precedence over one that is similarly named and found under ```GOPATH.
+Regardless of the way ```GOPATH``` is configured, a package found in ```GOROOT``` will always take precedence over one that is similarly named and found under ```GOPATH```.
 
 
 
@@ -94,3 +94,5 @@ It basically consists in either [a.](https://github.com/go-lang-plugin-org/go-la
 
 
 ## IntelliJ IDEA Platform and Go Workspaces/GOPATH
+
+TBD.

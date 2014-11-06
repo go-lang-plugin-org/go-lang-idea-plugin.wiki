@@ -1,8 +1,8 @@
 # This document is an attempt to reflect the GOPATH use cases.
 
-- Workspaces
-- GOPATH
-- IntelliJ IDEA Platform and Go Workspaces/GOPATH
+- [Workspaces](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#workspaces)
+- [GOPATH](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#gopath)
+- [IntelliJ IDEA Platform and Go Workspaces/GOPATH](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#intellij-idea-platform-and-go-workspacesgopath)
 
 ## Workspaces
 

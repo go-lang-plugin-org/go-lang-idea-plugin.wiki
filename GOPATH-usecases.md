@@ -17,4 +17,4 @@ Below is a description
 ## c. Individual setting per project
 
 This setting can be chosen by users who want an even more fine grained separation for their projects.
-It basically consists in either a. or b. but set for each individual project the user is working on.
+It basically consists in either [a.](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#a-global-single-path) or [b.](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#b-global-multiple-paths) but set for each individual project the user is working on.

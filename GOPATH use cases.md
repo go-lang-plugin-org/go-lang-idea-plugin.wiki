@@ -16,9 +16,9 @@ Go code must be kept inside a workspace. A workspace is a directory hierarchy wi
 - **pkg** contains package objects, and
 - **bin** contains executable commands.
 
-The go tool builds source packages and installs the resulting binaries to the pkg and bin directories.
+The ```go tool``` builds source packages and installs the resulting binaries to the **pkg** and **bin** directories.
 
-The src subdirectory typically contains multiple version control repositories (such as for Git or Mercurial) that track the development of one or more source packages.
+The **src** subdirectory typically contains multiple version control repositories (such as for Git or Mercurial) that track the development of one or more source packages.
 
 To give you an idea of how a workspace looks in practice, here's an example:
 
@@ -51,7 +51,6 @@ src/
 ```
 
 ## GOPATH
-
 
 ```GOPATH``` is an environment variable used by Go in order to store third party packages as well as user projects. Directories inside the ```GOPATH``` will have this structure always.
 

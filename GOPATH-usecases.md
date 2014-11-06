@@ -1,0 +1,1 @@
+This document is an attempt to reflect the GOPATH usecases.

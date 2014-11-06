@@ -54,7 +54,7 @@ src/
 
 ```GOPATH``` is an environment variable used by Go in order to store third party packages as well as user projects. Directories inside the ```GOPATH``` will have this structure always.
 
-Setting this affects the way the ``` go ``` tool, as well as third party tools, are working with the go sources. 
+Setting this affects the way the ```go tool```, as well as third party tools, are working with the go sources. 
 
 There are currently three major cases which could reflect in it's configuration:
 
@@ -63,8 +63,6 @@ There are currently three major cases which could reflect in it's configuration:
 - [c. individual setting per project](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#c-individual-setting-per-project)
 
 Regardless of the way ```GOPATH``` is configured, a package found in ```GOROOT``` will always take precedence over one that is similarly named and found under ```GOPATH```.
-
-
 
 Below is a description of each of the possible variants.
 
@@ -76,7 +74,28 @@ This can be used in the following way:
 $ export GOPATH=/home/florin/go
 ```
 
-This is the most frequent setting encountered by the Go users as well as the one that seems to be preferred by the Go team.
+When this setting is used the following things will happen:
+- packages will be downloaded into ```$GOPATH/src/``` folder.
+- packages will be built into ```$GOPATH/pkg/_target_plaftorm_/```
+- packages that contains a command will be built into ```$GOPATH/bin/```
+
+Example:
+
+Running the following command will have the results bellow. (note, the ```GOPATH``` directory must exist and be writable by the user, Ubuntu is used in this example)
+```bash
+export GOPATH=/home/florin/go 
+go get code.google.com/p/go.tools/cmd/goimports
+```
+
+```
+/home/florin/go/src/code.google.com/p/go.tools/ #the directory is being created and sources are cloned there
+
+/home/florin/go/pkg/linux_amd64/code.google.com/p/go.tools/imports.a # the directory as well as the .a file are created
+
+/home/florin/go/bin/goimports # the directory and executable are created
+```
+
+NOTE: This _seems_ to be the most frequent setting encountered by the Go users as well as the one that seems to be preferred by the Go team. (assumption is made based on observation on previous tickets as well as studying the community)
 
 ### b. Global multiple paths
 

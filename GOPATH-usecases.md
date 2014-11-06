@@ -4,9 +4,9 @@
 
 There are currently three major cases which could reflect in it's configuration:
 
-- a. global single path
-- b. global multiple paths
-- c. individual setting per project.
+- [a. global single path](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#a-global-single-path)
+- [b. global multiple paths](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#b-global-multiple-paths)
+- [c. individual setting per project](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#c-individual-setting-per-project)
 
 Below is a description 
 

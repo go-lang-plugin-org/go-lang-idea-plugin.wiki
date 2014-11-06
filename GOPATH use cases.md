@@ -88,16 +88,16 @@ go get code.google.com/p/go.tools/cmd/goimports
 ```
 
 ```
-/home/florin/go/src/code.google.com/p/go.tools/ #the directory is being created and sources are cloned there
+$GOPATH/src/code.google.com/p/go.tools/ #the directory is being created and sources are cloned there
 
-/home/florin/go/pkg/linux_amd64/code.google.com/p/go.tools/imports.a # the directory as well as the .a file are created
+$GOPATH/pkg/linux_amd64/code.google.com/p/go.tools/imports.a # the directory as well as the .a file are created
 
-/home/florin/go/bin/goimports # the directory and executable are created
+$GOPATH/bin/goimports # the directory and executable are created
 ```
 
-Now, if one would want to create a project and start working on ```goimports```, the root directory for the project would be ```/home/florin/go/src/code.google.com/p/go.tools/imports```
+Now, if one would want to create a project and start working on ```goimports```, the root directory for the project would be ```$GOPATH/src/code.google.com/p/go.tools/imports```
 
-In file ```imports.go``` there's a dependency on another package, ```code.google.com/p/go.tools/astutil```. This package can be found under ```/home/florin/go/src/code.google.com/p/go.tools/astutil```.
+In file ```imports.go``` there's a dependency on another package, ```code.google.com/p/go.tools/astutil```. This package can be found under ```$GOPATH/src/code.google.com/p/go.tools/astutil```.
 
 If ```code.google.com/p/go.tools/imports``` package would be dependent on another package, then that package would be automatically retrieved by the ```go tool``` during the get operation and the sources would be under ```$GOPATH/src```.
 

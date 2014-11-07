@@ -1,7 +1,10 @@
-# This document is an attempt to reflect the GOPATH use cases.
+# This document tries to reflect the GOPATH use cases.
 
 - [Workspaces](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#workspaces)
 - [GOPATH](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#gopath)
+    - [a. global single path](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#a-global-single-path)
+    - [b. global multiple paths](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#b-global-multiple-paths)
+    - [c. individual setting per project](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#c-individual-setting-per-project)
 - [IntelliJ IDEA Platform and Go Workspaces/GOPATH](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#intellij-idea-platform-and-go-workspacesgopath)
 
 ## Workspaces
@@ -116,6 +119,9 @@ another package, then that package would be automatically retrieved by the
 
 The lookup for sources in this case is: ```GOROOT``` then ```GOPATH```.
 
+It is considered a good practice to add ```$GOPATH/bin``` to the system path,
+like this: ``` export PATH=$PATH:$GOPATH/bin```.
+
 NOTE: This _seems_ to be the most frequent setting encountered by the Go users
 as well as the one that seems to be preferred by the Go team. (assumption is
 made based on observation on previous tickets as well as studying the community)
@@ -184,6 +190,9 @@ would reuse packages from ```projectB``` but it's not needed when ```projectB```
 needs to use a package from ```projectA``` as that is already in the ```GOPATH```.
 
 The lookup for sources in this case is: ```GOROOT``` then ```GOPATH[0],GOPATH[1],(...)```.
+
+It is considered a good practice to add ```$(GOPATH[0])/bin``` to the system path,
+like this: ``` export PATH=$PATH:$(GOPATH[0])/bin```.
 
 Note: this is recommanded as a good practice if the user wants to keep third
 party sources separated from the project sources. However it makes things

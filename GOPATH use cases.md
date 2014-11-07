@@ -138,7 +138,7 @@ When this setting is used the following things will happen:
 
 - packages will be downloaded into ```$GOPATH[0]/src/```
 - packages will be built into ```$GOPATH[0]/pkg/_target_plaftorm_/```
-- packages that contains a command will be built into ```$GOPATH\[0\]/bin/```
+- packages that contains a command will be built into ```$GOPATH[0]/bin/```
 
 ```GOPATH[0]``` means the first directory from the value of ```GOPATH```
 which in the example would be ```/home/florin/go```

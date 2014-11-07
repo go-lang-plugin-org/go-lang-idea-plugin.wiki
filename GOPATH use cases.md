@@ -108,8 +108,7 @@ Now, if one would want to create a project and start working on ```goimports```,
 the root directory for the project would be ```$GOPATH/src/code.google.com/p/go.tools/imports```
 
 In file ```imports.go``` there's a dependency on another package,
-```code.google.com/p/go.tools/astutil```. This package can be found under
- ```$GOPATH/src/code.google.com/p/go.tools/astutil```.
+```code.google.com/p/go.tools/astutil```. This package can be found under ```$GOPATH/src/code.google.com/p/go.tools/astutil```.
 
 If ```code.google.com/p/go.tools/imports``` package would be dependent on
 another package, then that package would be automatically retrieved by the

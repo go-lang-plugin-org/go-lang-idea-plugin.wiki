@@ -82,7 +82,7 @@ $ export GOPATH=/home/florin/go
 ```
 
 When this setting is used the following things will happen:
-- packages will be downloaded into ```$GOPATH/src/``` folder.
+- packages will be downloaded into ```$GOPATH/src/```
 - packages will be built into ```$GOPATH/pkg/_target_plaftorm_/```
 - packages that contains a command will be built into ```$GOPATH/bin/```
 
@@ -130,9 +130,9 @@ $ export GOPATH=/home/florin/go:/home/florin/project/go/projectA:/home/florin/pr
 
 When this setting is used the following things will happen:
 
-- packages will be downloaded into $GOPATH\[0\]/src/ folder.
-- packages will be built into $GOPATH\[0\]/pkg/_target_plaftorm_/
-- packages that contains a command will be built into $GOPATH\[0\]/bin/
+- packages will be downloaded into ```$GOPATH[0]/src/```
+- packages will be built into ```$GOPATH\[0\]/pkg/_target_plaftorm_/```
+- packages that contains a command will be built into ```$GOPATH\[0\]/bin/```
 
 ```GOPATH[0]``` means the first directory from the value of ```GOPATH```
 which in the example would be ```/home/florin/go```
@@ -161,9 +161,9 @@ This can be translated as:
 ```
 /home/florin/go/src/code.google.com/p/go.tools/ #the directory is being created and sources are cloned there
 
-$GOPATH[0]/pkg/linux_amd64/code.google.com/p/go.tools/imports.a # the directory as well as the .a file are created
+/home/florin/go/pkg/linux_amd64/code.google.com/p/go.tools/imports.a # the directory as well as the .a file are created
 
-$GOPATH[0]/bin/goimports # the directory and executable are created
+/home/florin/go/bin/goimports # the directory and executable are created
 ```
 
 Now, if one would want to create a project and start working on goimports,

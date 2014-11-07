@@ -137,7 +137,7 @@ $ export GOPATH=/home/florin/go:/home/florin/project/go/projectA:/home/florin/pr
 When this setting is used the following things will happen:
 
 - packages will be downloaded into ```$GOPATH[0]/src/```
-- packages will be built into ```$GOPATH\[0\]/pkg/_target_plaftorm_/```
+- packages will be built into ```$GOPATH[0]/pkg/_target_plaftorm_/```
 - packages that contains a command will be built into ```$GOPATH\[0\]/bin/```
 
 ```GOPATH[0]``` means the first directory from the value of ```GOPATH```

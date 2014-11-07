@@ -10,15 +10,18 @@ Workspaces are a fundamental concept for a Go program.
 
 _Extract from the [go manual about workspaces](https://golang.org/doc/code.html#Workspaces)_
 
-Go code must be kept inside a workspace. A workspace is a directory hierarchy with three directories at its root:
+Go code must be kept inside a workspace. A workspace is a directory hierarchy with
+three directories at its root:
 
 - **src** contains Go source files organized into packages (one package per directory),
 - **pkg** contains package objects, and
 - **bin** contains executable commands.
 
-The ```go tool``` builds source packages and installs the resulting binaries to the **pkg** and **bin** directories.
+The ```go tool``` builds source packages and installs the resulting binaries to the
+**pkg** and **bin** directories.
 
-The **src** subdirectory typically contains multiple version control repositories (such as for Git or Mercurial) that track the development of one or more source packages.
+The **src** subdirectory typically contains multiple version control repositories
+(such as for Git or Mercurial) that track the development of one or more source packages.
 
 To give you an idea of how a workspace looks in practice, here's an example:
 
@@ -52,9 +55,12 @@ src/
 
 ## GOPATH
 
-```GOPATH``` is an environment variable used by Go in order to store third party packages as well as user projects. Directories inside the ```GOPATH``` will have this structure always.
+```GOPATH``` is an environment variable used by Go in order to store third party
+packages as well as user projects. Directories inside the ```GOPATH``` will have
+this structure always.
 
-Setting this affects the way the ```go tool```, as well as third party tools, are working with the go sources. 
+Setting this affects the way the ```go tool```, as well as third party tools
+are working with the go sources.
 
 There are currently three major cases which could reflect in it's configuration:
 
@@ -62,7 +68,8 @@ There are currently three major cases which could reflect in it's configuration:
 - [b. global multiple paths](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#b-global-multiple-paths)
 - [c. individual setting per project](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#c-individual-setting-per-project)
 
-Regardless of the way ```GOPATH``` is configured, a package found in ```GOROOT``` will always take precedence over one that is similarly named and found under ```GOPATH```.
+Regardless of the way ```GOPATH``` is configured, a package found in ```GOROOT```
+will always take precedence over one that is similarly named and found under ```GOPATH```.
 
 Below is a description of each of the possible variants.
 
@@ -81,10 +88,12 @@ When this setting is used the following things will happen:
 
 Example:
 
-Running the following command will have the results bellow. (note, the ```GOPATH``` directory must exist and be writable by the user, Ubuntu is used in this example)
+Running the following command will have the results bellow. (note, the
+```GOPATH``` directory must exist and be writable by the user, Ubuntu
+is used in this example)
 ```bash
-export GOPATH=/home/florin/go 
-go get code.google.com/p/go.tools/cmd/goimports
+$ export GOPATH=/home/florin/go
+$ go get code.google.com/p/go.tools/cmd/goimports
 ```
 
 ```
@@ -95,27 +104,102 @@ $GOPATH/pkg/linux_amd64/code.google.com/p/go.tools/imports.a # the directory as 
 $GOPATH/bin/goimports # the directory and executable are created
 ```
 
-Now, if one would want to create a project and start working on ```goimports```, the root directory for the project would be ```$GOPATH/src/code.google.com/p/go.tools/imports```
+Now, if one would want to create a project and start working on ```goimports```,
+the root directory for the project would be ```$GOPATH/src/code.google.com/p/go.tools/imports```
 
-In file ```imports.go``` there's a dependency on another package, ```code.google.com/p/go.tools/astutil```. This package can be found under ```$GOPATH/src/code.google.com/p/go.tools/astutil```.
+In file ```imports.go``` there's a dependency on another package,
+```code.google.com/p/go.tools/astutil```. This package can be found under
+ ```$GOPATH/src/code.google.com/p/go.tools/astutil```.
 
-If ```code.google.com/p/go.tools/imports``` package would be dependent on another package, then that package would be automatically retrieved by the ```go tool``` during the get operation and the sources would be under ```$GOPATH/src```.
+If ```code.google.com/p/go.tools/imports``` package would be dependent on
+another package, then that package would be automatically retrieved by the
+ ```go tool``` during the get operation and the sources would be under ```$GOPATH/src```.
 
-NOTE: This _seems_ to be the most frequent setting encountered by the Go users as well as the one that seems to be preferred by the Go team. (assumption is made based on observation on previous tickets as well as studying the community)
+The lookup for sources in this case is: ```GOROOT``` then ```GOPATH```.
+
+NOTE: This _seems_ to be the most frequent setting encountered by the Go users
+as well as the one that seems to be preferred by the Go team. (assumption is
+made based on observation on previous tickets as well as studying the community)
 
 ### b. Global multiple paths
 
-This can be used in the following way:
+Another way to set up ```GOPATH``` is like this:
 
 ```bash
 $ export GOPATH=/home/florin/go:/home/florin/project/go/projectA:/home/florin/projects/go/projectB (...)
 ```
 
+When this setting is used the following things will happen:
+
+- packages will be downloaded into $GOPATH\[0\]/src/ folder.
+- packages will be built into $GOPATH\[0\]/pkg/_target_plaftorm_/
+- packages that contains a command will be built into $GOPATH\[0\]/bin/
+
+```GOPATH[0]``` means the first directory from the value of ```GOPATH```
+which in the example would be ```/home/florin/go```
+
+Example:
+
+Running the following command will have the results bellow. (note, the
+```GOPATH[0]``` directory must exist and be writable by the user, Ubuntu
+is used in this example)
+
+```bash
+$ export GOPATH=/home/florin/go:/home/florin/project/go/projectA
+$ go get code.google.com/p/go.tools/cmd/goimports
+```
+
+```
+$GOPATH[0]/src/code.google.com/p/go.tools/ #the directory is being created and sources are cloned there
+
+$GOPATH[0]/pkg/linux_amd64/code.google.com/p/go.tools/imports.a # the directory as well as the .a file are created
+
+$GOPATH[0]/bin/goimports # the directory and executable are created
+```
+
+This can be translated as:
+
+```
+/home/florin/go/src/code.google.com/p/go.tools/ #the directory is being created and sources are cloned there
+
+$GOPATH[0]/pkg/linux_amd64/code.google.com/p/go.tools/imports.a # the directory as well as the .a file are created
+
+$GOPATH[0]/bin/goimports # the directory and executable are created
+```
+
+Now, if one would want to create a project and start working on goimports,
+the root directory for the project would be ```$GOPATH[0]/src/code.google.com/p/go.tools/imports```.
+
+But if one would want to create a project called ```projectA```, then the
+root directory for it would be ```/home/florin/projects/go/projectA```.
+
+If a project called ```projectB``` would be created in ```/home/florin/projects/go/projectB```
+then the ```GOPATH``` would need to be changed like this:
+
+```bash
+$ export GOPATH=/home/florin/go:/home/florin/project/go/projectA:/home/florin/projects/go/projectB
+```
+
+This would be necesary to be done in order to cover the case when ```projectA```
+would reuse packages from ```projectB``` but it's not needed when ```projectB```
+needs to use a package from ```projectA``` as that is already in the ```GOPATH```.
+
+The lookup for sources in this case is: ```GOROOT``` then ```GOPATH[0],GOPATH[1],(...)```.
+
+Note: this is recommanded as a good practice if the user wants to keep third
+party sources separated from the project sources. However it makes things
+harder to use / understand by the users initially as they are not setting
+the correct workspace directory layout for the subsequent directories in ```GOPATH```.
+
 ### c. Individual setting per project
 
-This setting can be chosen by users who want an even more fine grained separation for their projects.
-It basically consists in either [a.](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#a-global-single-path) or [b.](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#b-global-multiple-paths) but set for each individual project the user is working on.
+This setting can be chosen by users who want an even more fine grained separation
+for their projects. It basically consists in either [a.](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#a-global-single-path)
+or [b.](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#b-global-multiple-paths)
+but set for each individual project the user is working on.
 
+Note: _some_ users prefer to have this as it can lead to better isolation for
+dependencies.
 
 ## IntelliJ IDEA Platform and Go Workspaces/GOPATH
 

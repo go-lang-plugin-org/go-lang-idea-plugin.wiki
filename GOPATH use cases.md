@@ -211,4 +211,11 @@ dependencies.
 
 ## IntelliJ IDEA Platform and Go Workspaces/GOPATH
 
-TBD.
+Preferably, IDEA should be able to import the GOPATH from the system.
+
+As this is not always possible, we can also allow the user to chose 
+the ```GOPATH``` directory (or at least the first one in the settings).
+
+Also, a common use case would be to allow projects to override the value
+individually / project so that the user has a high degree of control
+over it.

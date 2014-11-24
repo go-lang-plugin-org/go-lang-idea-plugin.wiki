@@ -50,8 +50,8 @@ for us to be successful. I classify them in two main classes: tablestakes and th
 
 ## Tablestakes - things that level the playing field
 
-* External compiler support (with proper compile error messages tracing back to files)
-* Robust / fast parsing of sources files
+* External compiler support (trace error back to sources)
+* Robust / fast parsing of source files
 * Perfect resolving of literals to definitions
 * Basic inspections like:
 
@@ -63,7 +63,7 @@ for us to be successful. I classify them in two main classes: tablestakes and th
     * unresolved names (using a name that is not defined inside the context)
     * TODO
 
-* proper internal formatter implementation that matches the `go fmt` formatting pixel perfect
+* proper internal formatter implementation that matches the `go fmt` tool
 * proper `$GOPATH` support via either modules / libraries
 * build tags support
 * Google App Engine support (build / test / upload / etc)

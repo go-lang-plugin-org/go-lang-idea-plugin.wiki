@@ -57,17 +57,22 @@ for us to be successful. I classify them in two main classes: tablestakes and th
 
     * Expression should be constant
     * Constant expression evaluation and highlighting of cast / conversions
-    * return statement inspection (parameter count mismatch with quickfixes where appropriate)
+    * return statement inspection (parameter count mismatch with quick fixes where appropriate)
     * multiple-var expr in single-var context
     * unused var / type / method / import / etc
     * unresolved names (using a name that is not defined inside the context)
+    * numeric format conversions (octal / hexa / decimal)
+    * string format conversions ( raw -> normal and viceversa )
+    * import optimizer
+    * automatic importer
     * TODO
 
-* proper internal formatter implementation that matches the `go fmt` formatting pixel perfect
+* proper internal formatter implementation that matches the `go fmt` tool to perfection
 * proper `$GOPATH` support via either modules / libraries
-* build tags support
+* build tags support ( target config -> change the package composition and/or show what kind of config would include the current file)
 * Google App Engine support (build / test / upload / etc)
 * proper test framework integration with display in the IDEA go runner and click to navigate from results.
+
 
 ## Extras
 
@@ -81,7 +86,9 @@ for us to be successful. I classify them in two main classes: tablestakes and th
     * method can be removed from interface (not used by the interface clients)
     * type T can / should be converted into an interface (go seems to favor interface declaration over explicit types)
     * move method M1, M2 into an internal package (hey aren't used outside of the package).
-    * co-routines potential issues: channel used after close, channel not created, etc
+    * [idea] potential co-routines and channel usage issues: channel used after close, channel not created, etc
+    * [idea] various inspections related to [[method values|https://golang.org/ref/spec#Method_values]] / [[method expressions|https://golang.org/ref/spec#Method_expressions]]
+    * [idea] detecting if a var can be a constant or the other way around (change a local const into a var if used inside an assignment)
     * TODO
 
 * dynamic expression type support (when x is assigned from an expression with a type `T'` which is a specialization of

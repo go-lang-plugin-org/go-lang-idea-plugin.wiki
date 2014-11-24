@@ -1,7 +1,18 @@
-Welcome to the google-go-lang-idea-plugin wiki!
+# Introduction
 
-* [[Howto Setup intellij go plugin]]
+This is a plugin for the IntelliJ IDEA IDE (and related IDE's) which intends to fully support developing in GO language
+with the same power and flexibility that the IDEA is adding to Java / Scala development. The intent is to support both
+standalone Go development and tooling integration with Google App Engine for seamless Go deployments in the cloud.
+
+There is a grand vision page explaining where we want end up with this plugin, some notion of status of where we are,
+what roadblock did we hit and finally how can you contribute and what kind of help we would need.
+
+Firstly please read the [[vision document|Vision]] to get a good idea of what we plan for it.
+
+Once you are happy with this you can either learn how to [[get it and use it|Howto Setup intellij go plugin]] or you
+can go and see how to contribute and try to help speed up the development.
+
+# Extra links
 
 * [[UseCases]]
 * [[Go Sdk Bundling & App engine support]]
-* [[GoIde packages]]

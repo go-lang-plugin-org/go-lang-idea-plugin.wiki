@@ -6,7 +6,7 @@
     - [b. global multiple paths](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#b-global-multiple-paths)
     - [c. individual setting per project](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#c-individual-setting-per-project)
 - [IntelliJ IDEA Platform and Go Workspaces/GOPATH](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#intellij-idea-platform-and-go-workspacesgopath)
-
+- [GOPATH sharing between GO and Go AppEngine](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#gopath-sharing-between-go-and-go-appEngine)
 ## Workspaces
 
 Workspaces are a fundamental concept for a Go program.
@@ -219,3 +219,9 @@ the ```GOPATH``` directory (or at least the first one in the settings).
 Also, a common use case would be to allow projects to override the value
 individually / project so that the user has a high degree of control
 over it.
+
+## GOPATH sharing between GO and Go AppEngine
+
+Another interesting case is when a user will have both Go and GO for AppEngine SDKs installed on his/her machine and wants to share the same ```GOPATH``` setting for packages.
+
+Go for AppEngine SDK and Go SDK are be able to share the packages between each-other without problems in their toolchains when they use the same ```GOPATH``` setting and as such, the IDE should be able to apply the same working principle.

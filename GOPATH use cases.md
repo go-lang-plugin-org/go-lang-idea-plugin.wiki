@@ -6,7 +6,7 @@
     - [b. global multiple paths](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#b-global-multiple-paths)
     - [c. individual setting per project](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#c-individual-setting-per-project)
 - [IntelliJ IDEA Platform and Go Workspaces/GOPATH](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#intellij-idea-platform-and-go-workspacesgopath)
-- [GOPATH sharing between Go and Go AppEngine](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#gopath-sharing-between-go-and-go-appengine)
+- [Sharing between Go and Go AppEngine](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#sharing-between-go-and-go-appengine)
 
 
 ## Workspaces
@@ -222,7 +222,7 @@ Also, a common use case would be to allow projects to override the value
 individually / project so that the user has a high degree of control
 over it.
 
-## GOPATH sharing between Go and Go AppEngine
+## Sharing between Go and Go AppEngine
 
 Another interesting case is when a user will have both Go and GO for AppEngine SDKs installed on his/her machine and wants to share the same ```GOPATH``` setting for packages.
 

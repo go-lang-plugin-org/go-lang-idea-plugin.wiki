@@ -7,6 +7,8 @@
     - [c. individual setting per project](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-usecases#c-individual-setting-per-project)
 - [IntelliJ IDEA Platform and Go Workspaces/GOPATH](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#intellij-idea-platform-and-go-workspacesgopath)
 - [GOPATH sharing between GO and Go AppEngine](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/GOPATH-use-cases#gopath-sharing-between-go-and-go-appEngine)
+
+
 ## Workspaces
 
 Workspaces are a fundamental concept for a Go program.

@@ -10,7 +10,7 @@ what roadblock did we hit and finally how can you contribute and what kind of he
 Firstly please read the [[vision document|Vision]] to get a good idea of what we strive for.
 
 Once you are happy with this you can either learn how to [[get it and use it|Howto Setup intellij go plugin]] or you
-can go and see [[how to contribute|How to contribute]] and try to help us get faster to our goals.
+can go and see [How to contribute](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/blob/master/contributing.md) and try to help us get faster to our goals.
 
 # Extra links
 

@@ -1,9 +1,7 @@
 # What
 We want to create the best Go development experience across all the tools available.
 
-We want to opinionated, correct and helpful about best practices that are available inside the Go community. We want to
-be able to take the mind of the developer of the toolchain / language kinks as much as possible and enable him to better
-  reach the flow needed to properly a language like go.
+We want to be opinionated, correct and helpful about best practices that are available inside the Go community. We want to take the developer's mind off the tooling and enable them to get into a state of "flow" while coding in Go.
 
 # How
 To achieve this we need to uphold ourselves to a set of principles the enable the *What*. These principles are:

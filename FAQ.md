@@ -9,11 +9,13 @@ Also, as annoying as things might be, please don't bump, +1, or comment with thi
 
 **A**: At the moment the plugin doesn't support this feature. For more information, please read: [#1413](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/pull/1413) and [#1414](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/pull/1414). Just use the Run Configurations or the good old command line :)
 
+---
 
 **Q**: I've clicked on the nightly / alpha link and I get a 404. Why doesn't it work?
 
 **A**: That's because you are not suppoed to do that. Please add them in the IDE via the Custom Repository feature (see README for details)
 
+---
 
 **Q**: I get a 404 for the nightly / alpha link in the IDE. Why doesn't it work?
 

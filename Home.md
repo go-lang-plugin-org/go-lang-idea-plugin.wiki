@@ -15,6 +15,5 @@ Once you are happy with this you can see [How to contribute](https://github.com/
 
 We are looking to proper places for these.
 
-* [[UseCases]]
 * [[v1.0.0-Setup-initial-project]]
 * [[FAQ]]

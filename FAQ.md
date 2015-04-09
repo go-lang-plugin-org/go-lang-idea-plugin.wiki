@@ -7,7 +7,7 @@ Also, as annoying as things might be, please don't bump, +1, or comment with thi
 
 **Q**: What are the supported IDEs?
 
-**A**: The plugin supports all JetBrains IDEs based on IntelliJ Platform >= 141.2. It is known to work with IntelliJ IDEA (Ultimate and Community), RubyMine 7.1 RC1, PHPStorm 9, WebStorm 10, PyCharm 4.5. As such, please check your IDE build platform before giving it a try.
+**A**: The plugin supports all JetBrains IDEs based on IntelliJ Platform >= 141.2. It is known to work with IntelliJ IDEA (Ultimate and Community), RubyMine 7.1 RC, PHPStorm 9, WebStorm 10, PyCharm 4.5. As such, please check your IDE build platform before giving it a try.
 
 **Q**: I've tried an action from the ```Build``` menu but nothing happens
 

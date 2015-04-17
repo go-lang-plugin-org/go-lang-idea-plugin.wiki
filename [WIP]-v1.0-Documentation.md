@@ -61,11 +61,39 @@ the IDE itself.
 
 After installing the plugin, you can proceed to setup a go project from existing sources.
 
+![Import project option](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot43.png)
 
+Then select the existing project directory.
+
+![Select the existing project directory](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot44.png)
+
+Select ```Next``` until you are greeted with the SDK selection dialog
+
+![SDK selector dialog](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot48.png)
+
+After you've configured the Go SDK, you can then proceed with the rest of the project setup.
+
+Once the wizard finishes, please allow for some time for the IDE to index all your data from the Go SDK and GOPATH. Usually it can take up to a couple of minutes for it to finish (speed might vary based on many factors such as disk speed / CPU usage etc.). While the indexing is in progress some of the features like code completion or code inspections will be suspended.
+
+![IDE indexing](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot52.png)
 
 ##Setting up the Go SDK
 
-##Setting up a project from scratch
+When you are greeted with the SDK selection dialog, if you don't have a Go SDK already selected, you need to select ```Configure```.
+
+![SDK selector dialog](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot48.png)
+
+Select the Go installation directory.
+
+![Go SDK directory](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot49.png)
+
+##Changing the Go Libraries (GOPATH libraries)
+
+Make sure that your GOPATH is reflected in the plugin settings.
+
+If it's the first time you open a project, you are prompted to check the ```Go Libraries```. Clicking on the ```Go Libraries configuration``` link will open up a window where you can make sure that your GOPATH settings are reflected there.
+
+![Go Libraries configuration dialog](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot52.png)
 
 ##Running your application
 
@@ -80,8 +108,6 @@ After installing the plugin, you can proceed to setup a go project from existing
 ###Running all the tests in a package
 
 ###Running tests using a filter
-
-##Changing the Go Libraries (GOPATH libraries)
 
 ##Structure view of the project
 
@@ -104,3 +130,5 @@ After installing the plugin, you can proceed to setup a go project from existing
 ##Creating your Go file template
 
 ##Creating / using Go Live templates
+
+##Setting up a project from scratch

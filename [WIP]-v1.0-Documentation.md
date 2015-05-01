@@ -97,17 +97,45 @@ If it's the first time you open a project, you are prompted to check the ```Go L
 
 ##Running your application
 
+The plugin allows you to run your app via two methods:
+- ```go run```
+- ```go build```
+
 ###Running using ```go run```
+
+If you want to run your application via this method, you need to navigate to ```Run | Edit Configurations```. 
+
+There, you should select the green ```+``` to add a new configuration, then select ```Go Single File```.
+
+In the right side of the configuration dialog you'll be able to chose the file which holds the ```main()``` function and customize some of the details, such as working directory and environment variables. You can also give a name to this run configuration and then select ```OK```.
+
+After creating a new run configuration, all you need to do is navigate to ```Run``` and select the ```Run 'Your Run Configuration Name'``` option. In case you have multiple run configurations, you can chose which configuration to run by selecting ```Run...``` from the ```Run``` menu and then picking the desired configuration name from the list.
 
 ###Running using ```go build```
 
+The same steps apply for this configuration as the one with ```go run```.
+
+The only difference is that instead of creating a ```Go Single File``` run configuration you must select ```Go Application``` from the list of run configuration types when creating the run configuration.
+
 ##Running tests
+
+Running tests in IntelliJ IDEA is as simple as creating a new run configuration just as you'd do for normally running your application.
+
+In addition to just running the tests, if you select ```Run 'Your Test Run Configuration Name' with Coverage``` you'll be able to also receive the test coverage output in the IDE.
 
 ###Running all the tests in a directory
 
+In order to run all tests from the a certain directory you must select the directory option when creating a ```Go test``` configuration, then specify the full path to the directory you want to run the tests from.
+
 ###Running all the tests in a package
 
+Running tests from a package is almost the same as running the tests from a directory with the exception you can just type the fully qualified import path of the package instead of the directory path.
+
+For example, you'd like to test the package ```subpackage``` from the package ```github.com/dlsniper/demo``` you'd need to type ```github.com/dlsniper/demo/subpackage```. The IDE will assist you with autocompletion for the package path.
+
 ###Running tests using a filter
+
+If you want to run only part of the test suite then you can specify the test you'd like ```-run=TestMyFunc``` in the ```Program Arguments``` section of the run configuration.
 
 ##Structure view of the project
 

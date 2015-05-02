@@ -1,4 +1,5 @@
 Project info:
+- [Documentation](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation)
 - [FAQ](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/FAQ)
 - [Contributing to the plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/blob/master/CONTRIBUTING.md#how-to-contribute)
 
@@ -21,7 +22,7 @@ Plugin usage:
 - [Using renaming refactoring functionality](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#using-renaming-refactoring-functionality)
 - [Formatting the source code](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#formatting-the-source-code)
   - [Invoking code formatting manually](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#invoking-code-formatting-manually)
-  - [Running go fmt on GIT commit](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#running-go-fmt-on-git-commit)
+  - [Running ```go fmt``` on GIT commit](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#running-go-fmt-on-git-commit)
 - [Finding usage occurrences](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#finding-usage-occurrences)
 - [Changing default color scheme](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#changing-default-color-scheme)
 - [Creating your Go file template](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#creating-your-go-file-template)

@@ -77,6 +77,12 @@ Select the Go installation directory.
 
 ![Go SDK directory](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot49.png)
 
+###Setting up the Go AppEngine SDK
+
+Setting up the Go AppEngine SDK follows the same steps as the normal Go SDK.
+
+If you extracted the archive for Go AppEngine SDK to ```/usr/local/go_appengine``` then please point the SDK root directory to ```/usr/local/go_appengine``` in your IDE and it should recognize the SDK correctly.
+ 
 ***
 
 ##Changing the Go Libraries (GOPATH libraries)

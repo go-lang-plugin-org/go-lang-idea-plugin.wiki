@@ -55,6 +55,10 @@ Once the wizard finishes, please allow for some time for the IDE to index all yo
 
 ![IDE indexing](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot52.png)
 
+##Setting up a project from scratch
+
+TODO Document this
+
 ##Setting up the Go SDK
 
 When you are greeted with the SDK selection dialog, if you don't have a Go SDK already selected, you need to select ```Configure```.
@@ -64,8 +68,6 @@ When you are greeted with the SDK selection dialog, if you don't have a Go SDK a
 Select the Go installation directory.
 
 ![Go SDK directory](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot49.png)
-
-##Setting up a project from scratch
 
 ##Changing the Go Libraries (GOPATH libraries)
 
@@ -173,6 +175,12 @@ You can find the usages of a certain element by accessing ```Edit | Find | Find 
 
 ##Changing default color scheme
 
+TODO Document this
+
 ##Creating your Go file template
 
+TODO Document this
+
 ##Creating / using Go Live templates
+
+TODO Document this

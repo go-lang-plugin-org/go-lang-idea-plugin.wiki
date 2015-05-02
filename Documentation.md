@@ -213,16 +213,59 @@ You can find the usages of a certain element by accessing ```Edit | Find | Find 
 
 ##Changing default color scheme
 
-TODO Document this
+The Go plugin for IntelliJ IDEA provides you with a wealth of configuration options when it comes to syntax highlighting.
+
+If you'd like to change it to better suit your needs you can access these by navigating to ```File | Settings | Editor | Colors & Fonts | Go```.
+
+You'll need to create your own custom schema before changing the settings. After that you need to select what you want to have changed, uncheck the ```Use inherited attribute``` check and you can customize the appearance as you wish.
+
+![Syntax highlight options](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot77.png)
+
+### Color schema from screenshots
+
+If you'd like to use the same color schema as in the screenshots, you can download the archive from here, [custom color schema](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/resources/color-settings.jar). After this, you can import it via ```File | Import Settings``` option. Please make a backup of your settings first using ```File | Export settings```.
+
+**Disclaimer**
+While I've exported only the needed files to make this work, I can't be hold responsible for any issues that will happen by using it. To the best of my knowledge it works with IntelliJ IDEA Ultimate / Community 14.1+.
 
 ***
 
 ##Creating your Go file template
 
-TODO Document this
+TODO Document this when https://github.com/go-lang-plugin-org/go-lang-idea-plugin/issues/1596 is done (or I learn how to use the feature).
 
 ***
 
-##Creating / using Go Live templates
+##Creating / using Live templates for Go code
 
-TODO Document this
+The plugin already includes some useful live templates for enhancing your coding speed but should you need to create one of your own, you can do so by accessing ```File | Settings | Editor | Live Templates```.
+
+![Live templates 1](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot79.png)
+
+There you'll be presented with a list of Live Templates groups. Chose Go, or create your own, and then the green ```+``` on the right side of the list.
+
+![Live templates 2](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot80.png)
+
+Select ```Live template``` from the list.
+
+![Live templates 3](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot81.png)
+
+Type the abbreviation, which also serves as a keyword that you'll use when typing your code. It can be as long as you need it to be. Also, a description of the live template should be inserted to be more meaningful when presented in the auto-complete options.
+
+![Live templates 4](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot82.png)
+
+You can then proceed to type the code you want to be created in the ```Template text:``` section.
+
+![Live templates 5](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot83.png)
+
+After that, you can select where the live template should be active, usually it's a ```Go block```
+
+![Live templates 6](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot84.png)
+
+Once this is done, you can then proceed back to your code and start typing the abbreviation you just added for the Live Template.
+
+![Live templates 7](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot85.png)
+
+Pressing ```Tab``` will expand it to the full text in the ```Template text:``` section and you'll be able to type in any placeholders that you've set in the template. Like for refactoring, when you've finished typing, press ```Enter``` for changes to take effect or ```Esc``` do dismiss the changes.
+
+![Live templates 8](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot86.png)

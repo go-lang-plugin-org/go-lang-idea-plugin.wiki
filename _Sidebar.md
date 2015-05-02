@@ -1,3 +1,6 @@
+- [FAQ](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/FAQ)
+- [Contributing to the plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/blob/master/CONTRIBUTING.md#how-to-contribute)
+
 - [Installing the plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#installing-the-plugin)
 - [Setting up the Go SDK](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#setting-up-the-go-sdk)
 - [Setting up a project from existing sources](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#setting-up-a-project-from-existing-sources)

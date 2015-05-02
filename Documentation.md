@@ -65,6 +65,8 @@ Select the Go installation directory.
 
 ![Go SDK directory](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot49.png)
 
+##Setting up a project from scratch
+
 ##Changing the Go Libraries (GOPATH libraries)
 
 Make sure that your GOPATH is reflected in the plugin settings.
@@ -174,5 +176,3 @@ You can find the usages of a certain element by accessing ```Edit | Find | Find 
 ##Creating your Go file template
 
 ##Creating / using Go Live templates
-
-##Setting up a project from scratch

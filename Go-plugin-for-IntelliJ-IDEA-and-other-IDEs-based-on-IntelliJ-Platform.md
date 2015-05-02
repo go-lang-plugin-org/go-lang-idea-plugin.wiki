@@ -1,5 +1,3 @@
-# Intro
-
 This is a plugin for the IntelliJ IDEA IDE (and other IDEs based on the IntelliJ Platform) which intends to fully support developing in GO language with the same power and flexibility that the IDEA is adding to Java / Scala development. 
 
 The intent is to support both standalone Go development and tooling integration with Google App Engine for seamless Go deployments in the cloud.

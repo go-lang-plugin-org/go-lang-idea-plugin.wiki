@@ -1,6 +1,7 @@
 Project info:
 - [Documentation](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation)
 - [FAQ](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/FAQ)
+- [Reporting issues](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/blob/master/CONTRIBUTING.md#reporting-errors)
 - [Contributing to the plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/blob/master/CONTRIBUTING.md#how-to-contribute)
 
 Plugin usage:

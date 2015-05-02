@@ -12,6 +12,8 @@ Some assumptions are made about your working environment:
 
 The IntelliJ Platform offers a great deal of keyboard shortcuts and a number of ways to customize them as such, this document will usually prefer the mouse interaction and let the reader discover the shortcuts corresponding the various actions.
 
+***
+
 ##Installing the plugin
 
 Pre-release builds can be installed on IntelliJ platform 141.2 or greater. It corresponds to IntelliJ IDEA 14.1, WebStorm 10, PhpStorm 9.
@@ -35,6 +37,8 @@ The above links are not meant to be used in browsers. As such, don't report issu
 about them not working or being inaccessible unless you are getting an error from
 the IDE itself.
 
+***
+
 ##Setting up a project from existing sources
 
 After installing the plugin, you can proceed to setup a go project from existing sources.
@@ -55,9 +59,13 @@ Once the wizard finishes, please allow for some time for the IDE to index all yo
 
 ![IDE indexing](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot52.png)
 
+***
+
 ##Setting up a project from scratch
 
 TODO Document this
+
+***
 
 ##Setting up the Go SDK
 
@@ -69,6 +77,8 @@ Select the Go installation directory.
 
 ![Go SDK directory](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot49.png)
 
+***
+
 ##Changing the Go Libraries (GOPATH libraries)
 
 Make sure that your GOPATH is reflected in the plugin settings.
@@ -77,11 +87,15 @@ If it's the first time you open a project, you are prompted to check the ```Go L
 
 ![Go Libraries configuration dialog](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot52.png)
 
+***
+
 ##Running your application
 
 The plugin allows you to run your app via two methods:
 - ```go run```
 - ```go build```
+
+***
 
 ###Running using ```go run```
 
@@ -93,11 +107,15 @@ In the right side of the configuration dialog you'll be able to chose the file w
 
 After creating a new run configuration, all you need to do is navigate to ```Run``` and select the ```Run 'Your Run Configuration Name'``` option. In case you have multiple run configurations, you can chose which configuration to run by selecting ```Run...``` from the ```Run``` menu and then picking the desired configuration name from the list.
 
+***
+
 ###Running using ```go build```
 
 The same steps apply for this configuration as the one with ```go run```.
 
 The only difference is that instead of creating a ```Go Single File``` run configuration you must select ```Go Application``` from the list of run configuration types when creating the run configuration.
+
+***
 
 ##Running tests
 
@@ -119,17 +137,23 @@ For example, you'd like to test the package ```subpackage``` from the package ``
 
 If you want to run only part of the test suite then you can specify the test you'd like ```-run=TestMyFunc``` in the ```Program Arguments``` section of the run configuration.
 
+***
+
 ##Structure view of the project
 
 You can view the structure of a certain file by navigating to the ```View | Tool Windows | Structure View```. 
 
 ![Project structure view](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot69.png)
 
+***
+
 ##Using code completion
 
 Using code completion features is as straight forward as starting to type what you what and the plugin will present you various options depending on the context you are in.  
 
 ![Example completion](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot70.png)
+
+***
 
 ##Using code navigation
 
@@ -143,11 +167,15 @@ To navigate to the definition of the function / member / method / variable / con
 
 ![Code navigation example 1](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot73.png)
 
+***
+
 ##Using renaming refactoring functionality
 
 You can easily rename a function, variable or constant by accessing ```Refactor | Rename...```. All the instances of the refactor target will be highlighted. When you've finished renaming your target you can press enter your changes will be applied. If you decide to stop, you can press escape and your changes will be undone.
 
 ![Rename refactoring](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot74.png)
+
+***
 
 ##Formatting the source code
 
@@ -167,19 +195,27 @@ You can also run ```go fmt``` before you commit your changes by ticking the box 
 
 ![go fmt on git commit](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot75.png)
 
+***
+
 ##Finding usage occurrences
 
 You can find the usages of a certain element by accessing ```Edit | Find | Find usages```. A tool window will appear highlighting every usages that the plugin is able to find.
 
 ![Find usages example](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot76.png)
 
+***
+
 ##Changing default color scheme
 
 TODO Document this
 
+***
+
 ##Creating your Go file template
 
 TODO Document this
+
+***
 
 ##Creating / using Go Live templates
 

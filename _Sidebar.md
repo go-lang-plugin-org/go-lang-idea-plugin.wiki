@@ -6,7 +6,7 @@ Project info:
 Plugin usage:
 - [Installing the plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#installing-the-plugin)
 - [Setting up the Go SDK](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#setting-up-the-go-sdk)
-- [Setting up the Go AppEngine SDK](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#setting-up-the-go-appengine-sdk)
+  - [Setting up the Go AppEngine SDK](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#setting-up-the-go-appengine-sdk)
 - [Setting up a project from existing sources](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#setting-up-a-project-from-existing-sources)
 - [Setting up a project from scratch](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#setting-up-a-project-from-scratch)
 - [Running your application](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#running-your-application)

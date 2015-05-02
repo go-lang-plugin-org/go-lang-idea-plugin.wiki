@@ -8,6 +8,7 @@ Some assumptions are made about your working environment:
 - GOROOT is ```/usr/local/go```
 - GOPATH/bin and GOROOT/bin are present in you PATH
 
+The IntelliJ Platform offers a great deal of keyboard shortcuts and a number of ways to customize them as such, this document will usually prefer the mouse interaction and let the reader discover the shortcuts corresponding the various actions.
 
 ## Table of Contents
 - [Installing the plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/%5BWIP%5D-v1.0-Documentation#installing-the-plugin)
@@ -24,7 +25,7 @@ Some assumptions are made about your working environment:
 - [Changing the Go Libraries (GOPATH libraries)](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/%5BWIP%5D-v1.0-Documentation#changing-the-go-libraries-gopath-libraries)
 - [Structure view of the project](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/%5BWIP%5D-v1.0-Documentation#structure-view-of-the-project)
 - [Using code completion](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/%5BWIP%5D-v1.0-Documentation#using-code-completion)
-- [Using core navigation](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/%5BWIP%5D-v1.0-Documentation#using-core-navigation)
+- [Using code navigation](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/%5BWIP%5D-v1.0-Documentation#using-code-navigation)
 - [Using renaming refactoring functionality](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/%5BWIP%5D-v1.0-Documentation#using-renaming-refactoring-functionality)
 - [Formatting the source code](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/%5BWIP%5D-v1.0-Documentation#formatting-the-source-code)
   - [Invoking code formatting manually](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/%5BWIP%5D-v1.0-Documentation#invoking-code-formatting-manually)
@@ -139,19 +140,57 @@ If you want to run only part of the test suite then you can specify the test you
 
 ##Structure view of the project
 
+You can view the structure of a certain file by navigating to the ```View | Tool Windows | Structure View```. 
+
+![Project structure view](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot69.png)
+
 ##Using code completion
 
-##Using core navigation
+Using code completion features is as straight forward as starting to type what you what and the plugin will present you various options depending on the context you are in.  
+
+![Example completion](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot70.png)
+
+##Using code navigation
+
+You can navigate your way around the code in multiple ways.
+
+To navigate to the definition of the function / member / method / variable / constant by using ```Navigate | Declaration``` or by using ```CTRL + click``` (on Mac, ```CMD + click```) interaction.
+
+![Code navigation example 1](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot71.png)
+
+![Code navigation example 2](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot72.png)
+
+![Code navigation example 1](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot73.png)
 
 ##Using renaming refactoring functionality
 
+You can easily rename a function, variable or constant by accessing ```Refactor | Rename...```. All the instances of the refactor target will be highlighted. When you've finished renaming your target you can press enter your changes will be applied. If you decide to stop, you can press escape and your changes will be undone.
+
+![Rename refactoring](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot74.png)
+
 ##Formatting the source code
+
+Formatting the source code is a very important aspect in working with Go code. Your code is automatically formatted as you type.
+
+**NOTE**
+
+Currently this facility doesn't provide the same formatting as ```go fmt``` or ```goimports```. As such please read the following section in order to understand how you can format the code manually or using a GIT commit hook from within the IDE.
 
 ###Invoking code formatting manually
 
+If you'd like to format the code you are working on, you should select ```Code | Go fmt file``` or ```Code | Goimports file```. 
+
 ###Running go fmt on GIT commit
 
+You can also run ```go fmt``` before you commit your changes by ticking the box in the commit changes dialog of the IDE.
+
+![go fmt on git commit](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot75.png)
+
 ##Finding usage occurrences
+
+You can find the usages of a certain element by accessing ```Edit | Find | Find usages```. A tool window will appear highlighting every usages that the plugin is able to find.
+
+![Find usages example](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot76.png)
 
 ##Changing default color scheme
 

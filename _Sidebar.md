@@ -28,4 +28,4 @@ Plugin usage:
 - [Finding usage occurrences](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#finding-usage-occurrences)
 - [Changing default color scheme](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#changing-default-color-scheme)
 - [Creating your Go file template](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#creating-your-go-file-template)
-- [Creating / using Go Live templates](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#creating--using-go-live-templates)
+- [Creating / using Live templates for Go code](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#creating--using-live-templates-for-go-code)

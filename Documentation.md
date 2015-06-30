@@ -5,7 +5,7 @@ The theme used is named Darcula and it's part of the default IDE installation.
 The code color scheme is a custom made one, you can learn how to do it by visiting [this section](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#changing-default-color-scheme)
 
 Some assumptions are made about your working environment:
-- the IDE is launched from command line (or your environment can properly pass existing environment values to the IDE)
+- The IDE is launched from command line (or your environment can properly pass existing environment values to the IDE)
 - GOPATH is set to a single directory (e.g. ```/home/florinp/golang```)
 - GOROOT is ```/usr/local/go```
 - GOPATH/bin and GOROOT/bin are present in you PATH

@@ -19,7 +19,7 @@ Also, as annoying as things might be, please don't bump, +1, or comment with thi
 
 **Q**: I've clicked on the nightly / alpha link and I get a 404. Why doesn't it work?
 
-**A**: That's because you are not suppoed to do that. Please add them in the IDE via the Custom Repository feature (see README for details)
+**A**: That's because you are not supposed to do that. Please add them in the IDE via the Custom Repository feature (see README for details)
 
 ---
 

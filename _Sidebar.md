@@ -29,3 +29,4 @@ Plugin usage:
 - [Changing default color scheme](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#changing-default-color-scheme)
 - [Creating your Go file template](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#creating-your-go-file-template)
 - [Creating / using Live templates for Go code](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#creating--using-live-templates-for-go-code)
+- [Debugging Go applications](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/wiki/Documentation#debugging-a-go-project)

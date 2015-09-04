@@ -275,3 +275,12 @@ Pressing ```Tab``` will expand it to the full text in the ```Template text:``` s
 
 The plugin uses [delve](https://github.com/derekparker/delve) in order to provide the debugging features for your app. Please note that delve is under active development and not all platforms / architectures are not supported. Consult with the [delve wiki](https://github.com/derekparker/delve/wiki). Contributions to delve will also help improving the debugging functionality of the plugin so check the [issues list](https://github.com/derekparker/delve/issues) and see if you can contribute to it.
 
+To start using the debugging you will need to create a `Go application` run configuration and after that use `Run -> Debug '<name-of-the-configuration>'` and that's it.
+
+You can create breakpoints by clicking on the left gutter of the editor and you can use commands like `Step Over` and `Step into`. Watching variables is also possible.
+
+Please note that features like `Run to cursor` or better nicer display of structs/slices are not supported yet.
+
+You can read the full manual on how to use the debugging features of the IntelliJ Platform here: [https://www.jetbrains.com/idea/help/debugging.html](https://www.jetbrains.com/idea/help/debugging.html) but some features might not be available yet.
+
+If you encounter any issues with the plugin while debugging, please report them to our bug tracker and try to provide as much information as possible / a way to reproduce it (source code with steps to reproduce the issues would be the best, where possible).

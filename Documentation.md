@@ -269,3 +269,9 @@ Once this is done, you can then proceed back to your code and start typing the a
 Pressing ```Tab``` will expand it to the full text in the ```Template text:``` section and you'll be able to type in any placeholders that you've set in the template. Like for refactoring, when you've finished typing, press ```Enter``` for changes to take effect or ```Esc``` do dismiss the changes.
 
 ![Live templates 8](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot86.png)
+
+
+##Debugging a Go project
+
+The plugin uses [delve](https://github.com/derekparker/delve) in order to provide the debugging features for your app. Please note that delve is under active development and not all platforms / architectures are not supported. Consult with the [delve wiki](https://github.com/derekparker/delve/wiki). Contributions to delve will also help improving the debugging functionality of the plugin so check the [issues list](https://github.com/derekparker/delve/issues) and see if you can contribute to it.
+

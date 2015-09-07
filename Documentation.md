@@ -273,7 +273,9 @@ Pressing ```Tab``` will expand it to the full text in the ```Template text:``` s
 
 ##Debugging a Go project
 
-The plugin uses [delve](https://github.com/derekparker/delve) in order to provide the debugging features for your app. Please note that delve is under active development and not all platforms / architectures are not supported. Windows is not supported at the moment by delve, please watch [this issue](https://github.com/derekparker/delve/issues/198). Consult with the [delve wiki](https://github.com/derekparker/delve/wiki). Contributions to delve will also help improving the debugging functionality of the plugin so check the [issues list](https://github.com/derekparker/delve/issues) and see if you can contribute to it.
+The plugin uses [delve](https://github.com/derekparker/delve) in order to provide the debugging features for your app.
+
+Please note that delve is under active development and not all platforms / architectures are not supported. **_Windows is not supported at the moment by delve, please watch [this issue](https://github.com/derekparker/delve/issues/198)_**. Consult with the [delve wiki](https://github.com/derekparker/delve/wiki). Contributions to delve will also help improving the debugging functionality of the plugin so check the [issues list](https://github.com/derekparker/delve/issues) and see if you can contribute to it.
 
 To start using the debugging you will need to create a `Go application` run configuration and after that use `Run -> Debug '<name-of-the-configuration>'` and that's it.
 

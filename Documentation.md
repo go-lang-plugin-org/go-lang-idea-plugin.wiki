@@ -82,7 +82,7 @@ Select the Go installation directory.
 Setting up the Go AppEngine SDK follows the same steps as the normal Go SDK.
 
 If you extracted the archive for Go AppEngine SDK to ```/usr/local/go_appengine``` then please point the SDK root directory to ```/usr/local/go_appengine``` in your IDE and it should recognize the SDK correctly.
- 
+
 ***
 
 ##Changing the Go Libraries (GOPATH libraries)
@@ -105,7 +105,7 @@ The plugin allows you to run your app via two methods:
 
 ###Running using ```go run```
 
-If you want to run your application via this method, you need to navigate to ```Run | Edit Configurations```. 
+If you want to run your application via this method, you need to navigate to ```Run | Edit Configurations```.
 
 There, you should select the green ```+``` to add a new configuration, then select ```Go Single File```.
 
@@ -147,7 +147,7 @@ If you want to run only part of the test suite then you can specify the test you
 
 ##Structure view of the project
 
-You can view the structure of a certain file by navigating to the ```View | Tool Windows | Structure View```. 
+You can view the structure of a certain file by navigating to the ```View | Tool Windows | Structure View```.
 
 ![Project structure view](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot69.png)
 
@@ -155,7 +155,7 @@ You can view the structure of a certain file by navigating to the ```View | Tool
 
 ##Using code completion
 
-Using code completion features is as straight forward as starting to type what you what and the plugin will present you various options depending on the context you are in.  
+Using code completion features is as straight forward as starting to type what you what and the plugin will present you various options depending on the context you are in.
 
 ![Example completion](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot70.png)
 
@@ -193,7 +193,7 @@ Currently this facility doesn't provide the same formatting as ```go fmt``` or `
 
 ###Invoking code formatting manually
 
-If you'd like to format the code you are working on, you should select ```Code | Go fmt file``` or ```Code | Goimports file```. 
+If you'd like to format the code you are working on, you should select ```Code | Go fmt file``` or ```Code | Goimports file```.
 
 ###Running go fmt on GIT commit
 
@@ -223,7 +223,7 @@ You'll need to create your own custom schema before changing the settings. After
 
 ### Color schema from screenshots
 
-If you'd like to use the same color schema as in the screenshots, you can download the archive from here, [custom color schema](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/resources/color-settings.jar). After this, you can import it via ```File | Import Settings``` option. Please make a backup of your settings first using ```File | Export settings```.
+If you'd like to use the same color schema as in the screenshots, you can download the archive from here, [custom color schema](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/resources/idea14-colors.jar), compatible with IDEA 14.1.* only. After this, you can import it via ```File | Import Settings``` option. Please make a backup of your settings first using ```File | Export settings```.
 
 **Disclaimer**
 While I've exported only the needed files to make this work, I can't be hold responsible for any issues that will happen by using it. To the best of my knowledge it works with IntelliJ IDEA Ultimate / Community 14.1+.

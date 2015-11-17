@@ -91,8 +91,7 @@ Make sure that your GOPATH is reflected in the plugin settings.
 
 If it's the first time you open a project, you are prompted to check the ```Go Libraries```. Clicking on the ```Go Libraries configuration``` link will open up a window where you can make sure that your GOPATH settings are reflected there.
 
-![Go Libraries configuration dialog](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot52.png)
-
+![Go Libraries configuration dialog](https://cloud.githubusercontent.com/assets/140920/11209965/ba4dd366-8d35-11e5-8bd0-c45cbad733a7.png)
 ***
 
 ##Running your application

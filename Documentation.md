@@ -220,13 +220,6 @@ You'll need to create your own custom schema before changing the settings. After
 
 ![Syntax highlight options](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot77.png)
 
-### Color schema from screenshots
-
-If you'd like to use the same color schema as in the screenshots, you can download the archive from here, [custom color schema](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/resources/idea14-colors.jar), compatible with IDEA 14.1.* only. After this, you can import it via ```File | Import Settings``` option. Please make a backup of your settings first using ```File | Export settings```.
-
-**Disclaimer**
-While I've exported only the needed files to make this work, I can't be hold responsible for any issues that will happen by using it. To the best of my knowledge it works with IntelliJ IDEA Ultimate / Community 14.1+.
-
 ***
 
 ##Creating your Go file template

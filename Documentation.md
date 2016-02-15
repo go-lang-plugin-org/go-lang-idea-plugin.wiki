@@ -41,6 +41,10 @@ the IDE itself.
 
 ##Setting up a project from existing sources
 
+Due to the nature of different IDE's based on the Idea platform, there are two ways to achieve this based on what IDE you use. The procedure is the same for most IDE's except Android Studio, which is explained in [Setting up a project from existing sources in Android Studio](#android-studio).
+
+###IntelliJ, PHPStorm, PyCharm and WebStorm
+
 After installing the plugin, you can proceed to setup a go project from existing sources.
 
 ![Import project option](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot43.png)
@@ -59,7 +63,17 @@ Once the wizard finishes, please allow for some time for the IDE to index all yo
 
 ![IDE indexing](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot52.png)
 
-***
+###Android Studio
+
+Unlike most other Idea-based IDE's, Android Studio does not allow you to configure the SDK once you have opened a project, so the steps are a bit different.
+
+First, go to `File menu -> Open...` and browse to your project folder. Once you have selected it, click on the `OK` button to load it in the IDE.
+
+Then, either create a `.go` file, or open an existing `.go` file in the editor. You will see a message telling you that the type of the current module is not Go. Choose to change the module type to Go, and you will see the message disappear.
+
+Now, you need to manually load the Go SDK before you can assign it to your project. Go to the Project Structure (located at `File -> Project Structure...`) and choose the `SDKs` tab. It is likely that you don't see `Go` as an SDK. If you don't, click on `Add new SDK`, set the SDK type to `Go`, and browse to your `$GOROOT` (i.e. the location you have your Go installed to).
+
+Once you've added Go as an SDK, switch to the `Project` tab and choose `Go (<version number here>)` as the SDK for this project and click on `OK`. Now, everything must be working.
 
 ##Setting up a project from scratch
 

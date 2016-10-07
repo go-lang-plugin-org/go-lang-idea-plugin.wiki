@@ -2,7 +2,7 @@ The instructions and screenshots from this document are made using IntelliJ
 IDEA Ultimate 2016.1.2 but similar steps can be taken to replicate the
 functionality on other supported IDEs as well.
 
-The theme used is named ``Darcula` and it's part of the default IDE
+The theme used is named `Darcula` and it's part of the default IDE
 installation.
 
 The code color scheme is a custom made one, named `Darcula - dlsniper` and

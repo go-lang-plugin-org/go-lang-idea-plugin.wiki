@@ -1,1 +1,0 @@
-How to debug go width this plugin ???

@@ -1,4 +1,4 @@
-#FAQ
+# FAQ
 
 This page addresses some of the most frequent asked questions.
 Please read this before submitting an issue.

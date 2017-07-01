@@ -1,4 +1,4 @@
-#Go plugin for IntelliJ IDEA and other IDEs based on IntelliJ Platform
+## Go plugin for IntelliJ IDEA and other IDEs based on IntelliJ Platform
 
 This is a plugin for the IntelliJ IDEA IDE (and other IDEs based on the IntelliJ Platform) which intends to fully support developing in Go language with the same power and flexibility that the IDEA is adding to Java / Scala development. 
 

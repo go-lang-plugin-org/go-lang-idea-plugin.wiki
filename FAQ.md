@@ -1,8 +1,9 @@
 # FAQ
+This page addresses some of the most frequently asked questions about the plugin.
 
-This page addresses some of the most frequently asked questions about the go-lang-idea-plugin. Please read this before submitting an issue — contributions are always welcome. Thank you!
+**NOTE** Before reporting an error, please read these FAQs, the [How to contribute](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/blob/master/CONTRIBUTING.md#how-to-contribute) document, and search for the issue in the issue tracker. Also, please don't bump, +1 or "me too" issues. Contributions are welcome. Thank you.
 
-**NOTE** Please don't comment with "bump," "+1," "same for me," etc. If you're interested in a feature like this, please report an issue in the [Github repo](https://github.com/isaacs/github/issues) if one isn't already open.
+---
 
 **Q**: Which IDEs are supported?
 

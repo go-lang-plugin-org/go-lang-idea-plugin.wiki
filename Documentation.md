@@ -23,7 +23,7 @@ various actions.
 
 ***
 
-##Installing the plugin
+## Installing the plugin
 
 The plugin is compatible with IntelliJ Platform 2016.1 and newer. You can
 install it by using the plugin manager from your IDE.
@@ -49,14 +49,14 @@ error from the IDE itself.
 
 ***
 
-##Setting up a project from existing sources
+## Setting up a project from existing sources
 
 Due to the nature of different IDE's based on the Idea platform, there are two
 ways to achieve this based on what IDE you use. The procedure is the same for
 most IDE's except Android Studio, which is explained in:
 [Setting up a project from existing sources in Android Studio](#android-studio).
 
-###IntelliJ, PHPStorm, PyCharm and WebStorm
+### IntelliJ, PHPStorm, PyCharm and WebStorm
 
 First install the pllugin the you can proceed to setup a go project from
 existing sources.
@@ -83,7 +83,7 @@ code completion, inspections or running applications are suspended.
 
 ![IDE indexing](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/ide-indexing.png)
 
-###Android Studio
+### Android Studio
 
 Unlike most other IntelliJ-based IDE's, Android Studio does not allow you to
 configure the SDK once you have opened a project, so the steps are a bit
@@ -127,7 +127,7 @@ on how to create a new `Go SDK` for the plugin to be able to use.
 
 ***
 
-##Setting up the Go SDK
+## Setting up the Go SDK
 
 When you are greeted with the SDK selection dialog, if you don't have a Go SDK
 already selected, you need to select ```Configure```.
@@ -138,7 +138,7 @@ Select the Go installation directory.
 
 ![Go SDK directory](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot49.png)
 
-###Setting up the Go AppEngine SDK
+### Setting up the Go AppEngine SDK
 
 Setting up the Go AppEngine SDK follows the same steps as the normal Go SDK.
 
@@ -148,7 +148,7 @@ IDE and it will recognize the SDK correctly.
 
 ***
 
-##Changing the Go Libraries (Go packages)
+## Changing the Go Libraries (Go packages)
 
 Make sure that your GOPATH is reflected in the plugin settings.
 
@@ -160,7 +160,7 @@ reflected there.
 ![Go Libraries configuration dialog](https://cloud.githubusercontent.com/assets/140920/11209965/ba4dd366-8d35-11e5-8bd0-c45cbad733a7.png)
 ***
 
-##Running your application
+## Running your application
 
 The plugin allows you to run your app via two methods:
 - ```go run```
@@ -168,7 +168,7 @@ The plugin allows you to run your app via two methods:
 
 ***
 
-###Running using ```go run```
+### Running using ```go run```
 
 If you want to run your application via this method, you need to navigate to
 ```Run | Edit Configurations```.
@@ -210,13 +210,13 @@ In addition to just running the tests, if you select ```Run 'Your Test Run
 Configuration Name' with Coverage``` you'll be able to also receive the test
 coverage output in the IDE.
 
-###Running all the tests in a directory
+### Running all the tests in a directory
 
 In order to run all tests from the a certain directory you must select the
 directory option when creating a ```Go test``` configuration, then specify
 the full path to the directory you want to run the tests from.
 
-###Running all the tests in a package
+### Running all the tests in a package
 
 Running tests from a package is almost the same as running the tests from a
 directory with the exception you can just type the fully qualified import path
@@ -227,7 +227,7 @@ For example, you'd like to test the package ```subpackage``` from the package
 ```github.com/dlsniper/demo/subpackage```. The IDE will assist you with
 autocompletion for the package path.
 
-###Running tests using a filter
+### Running tests using a filter
 
 If you want to run only part of the test suite then you can specify the test
 you'd like ```-run=TestMyFunc``` in the ```Program Arguments``` section of
@@ -235,7 +235,7 @@ the run configuration.
 
 ***
 
-##Structure view of the project
+## Structure view of the project
 
 You can view the structure of a certain file by navigating to the
 ```View | Tool Windows | Structure View```.
@@ -244,7 +244,7 @@ You can view the structure of a certain file by navigating to the
 
 ***
 
-##Using code completion
+## Using code completion
 
 Using code completion features is as straight forward as starting to type what
 you what and the plugin will present you various options depending on the
@@ -254,7 +254,7 @@ context you are in.
 
 ***
 
-##Using code navigation
+## Using code navigation
 
 You can navigate your way around the code in multiple ways.
 
@@ -270,7 +270,7 @@ To navigate to the definition of the function / member / method / variable
 
 ***
 
-##Using renaming refactoring functionality
+## Using renaming refactoring functionality
 
 You can easily rename a function, variable or constant by accessing ```Refactor
 | Rename...```. All the instances of the refactor target will be highlighted.
@@ -282,7 +282,7 @@ be undone.
 
 ***
 
-##Formatting the source code
+## Formatting the source code
 
 Formatting the source code is a very important aspect in working with Go code.
 Your code is automatically formatted as you type.
@@ -294,12 +294,12 @@ Currently this facility doesn't provide the same formatting as ```go fmt``` or
 understand how you can format the code manually or using a GIT commit hook from
 within the IDE.
 
-###Invoking code formatting manually
+### Invoking code formatting manually
 
 If you'd like to format the code you are working on, you should select ```Code
 | Go Tools | Go fmt file``` or ```Code | Go Tools | Goimports file```.
 
-###Running go fmt on GIT commit
+### Running go fmt on GIT commit
 
 You can also run ```go fmt``` before you commit your changes by ticking the box
 in the commit changes dialog of the IDE.
@@ -308,7 +308,7 @@ in the commit changes dialog of the IDE.
 
 ***
 
-##Finding usage occurrences
+## Finding usage occurrences
 
 You can find the usages of a certain element by accessing ```Edit | Find |
 Find usages```. A tool window will appear highlighting every usages that the
@@ -318,7 +318,7 @@ plugin is able to find.
 
 ***
 
-##Changing default color scheme
+## Changing default color scheme
 
 The Go plugin for IntelliJ IDEA provides you with a wealth of configuration
 options when it comes to syntax highlighting.
@@ -335,13 +335,13 @@ you wish.
 
 ***
 
-##Creating your Go file template
+## Creating your Go file template
 
 TODO // Document this when https://github.com/go-lang-plugin-org/go-lang-idea-plugin/issues/1596 is done (or I learn how to use the feature).
 
 ***
 
-##Creating / using Live templates for Go code
+## Creating / using Live templates for Go code
 
 The plugin already includes some useful live templates for enhancing your
 coding speed but should you need to create one of your own, you can do so by
@@ -388,7 +388,7 @@ for changes to take effect or ```Esc``` do dismiss the changes.
 ![Live templates 8](https://raw.githubusercontent.com/wiki/go-lang-plugin-org/go-lang-idea-plugin/images/snapshot86.png)
 
 
-##Debugging a Go project
+## Debugging a Go project
 
 The plugin uses [delve](https://github.com/derekparker/delve) in order to provide
 the debugging features for your app.

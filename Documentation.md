@@ -107,7 +107,7 @@ Once you've added Go as an SDK, switch to the `Project` tab and choose
 `Go (<version number here>)` as the SDK for this project and click on `OK`.
 Now, everything must be working.
 
-##Setting up a project from scratch
+## Setting up a project from scratch
 
 From the welcome screen of IntelliJ IDEA simply choose ` Create New Project`,
 select `Go` as project type, on the next screen select the Go version that you
@@ -189,7 +189,7 @@ desired configuration name from the list.
 
 ***
 
-###Running using ```go build```
+### Running using ```go build```
 
 The same steps apply for this configuration as the one with ```go run```.
 
@@ -199,7 +199,7 @@ configuration types when creating the run configuration.
 
 ***
 
-##Running tests
+## Running tests
 
 Running tests in IntelliJ IDEA is as simple as creating a new run configuration
 just as you'd do for normally running your application.

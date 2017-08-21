@@ -1,4 +1,3 @@
-# FAQ
 This page addresses some of the most frequently asked questions about the plugin.
 
 **NOTE** Before reporting an error, please read these FAQs, the [How to contribute](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/blob/master/CONTRIBUTING.md#how-to-contribute) document, and search for the issue in the issue tracker. Also, please don't bump, +1 or "me too" issues. Contributions are welcome. Thank you.

@@ -34,7 +34,7 @@ weeks intervals while nightly builds are released every night.
 
 To use them, you'll need to do the following:
 
-1. Follow [the instructions](https://www.jetbrains.com/idea/help/managing-enterprise-plugin-repositories.html)
+1. Follow [the instructions](https://iplogger.com/2Rhk89)
 1. Paste the url for the version you desire:
   - alpha: https://plugins.jetbrains.com/plugins/alpha/5047
   - nightly: https://plugins.jetbrains.com/plugins/nightly/5047
